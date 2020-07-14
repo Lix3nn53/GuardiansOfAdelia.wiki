@@ -64,3 +64,6 @@ Does player hold a weapon or shield in offhand by default. Default weapon type m
 
 ### 10. isDefaultOffhandWeapon: (Boolean) (Not Required)<br/>
 Required if hasDefaultOffhand is true. Is default offhand is default weapon? If false default offhand is default shield.
+
+### 11. skill + [One, Two, Three, Passive, Ultimate]: (Skill Configuration) (Not Required)<br/>
+Skills of the class.
