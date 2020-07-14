@@ -51,19 +51,15 @@ List of weapon types class can use. First one is the default. <br/><br/>
 List of armor types class can use. First one is the default. <br/><br/>
 <b>Values:</b> EARTH_ARMOR, FIRE_ARMOR, LIGHTNING_ARMOR, WATER_ARMOR, WIND_ARMOR;
 
-### 7. armorGearTypes: (String List)<br/>
-List of armor types class can use. First one is the default. <br/><br/>
-<b>Values:</b> EARTH_ARMOR, FIRE_ARMOR, LIGHTNING_ARMOR, WATER_ARMOR, WIND_ARMOR;
-
-### 8. shieldGearTypes: (String List) (Not Required)<br/>
+### 7. shieldGearTypes: (String List) (Not Required)<br/>
 Required if hasDefaultOffhand is true and isDefaultOffhandWeapon is false. List of shield types class can use. First one is the default. <br/><br/>
 <b>Values:</b> BUCKLER, SHIELD;
 
-### 9. hasDefaultOffhand: (Boolean)<br/>
+### 8. hasDefaultOffhand: (Boolean)<br/>
 Does player hold a weapon or shield in offhand by default. Default weapon type most be one handed.
 
-### 10. isDefaultOffhandWeapon: (Boolean) (Not Required)<br/>
+### 9. isDefaultOffhandWeapon: (Boolean) (Not Required)<br/>
 Required if hasDefaultOffhand is true. Is default offhand is default weapon? If false default offhand is default shield.
 
-### 11. skill + [One, Two, Three, Passive, Ultimate]: (Skill Configuration) (Not Required)<br/>
+### 10. skill + [One, Two, Three, Passive, Ultimate]: (Skill Configuration) (Not Required)<br/>
 Skills of the class.
