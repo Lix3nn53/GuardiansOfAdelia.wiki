@@ -2,35 +2,36 @@ A class is the primary adventuring style of a player character which determines 
 
 Here is an example class configuration file without skills since skill configuration is another topic:
 
-    color: "DARK_PURPLE"
-    description:
-      - "Due to their incredible speed and agility,"
-      - "Rogues are an expert at dealing"
-      - "damage in a short amount of time!"
-    classIconCustomModelData: 11
-    attributeTierFire: 5
-    attributeTierWater: 3
-    attributeTierEarth: 6
-    attributeTierLightning: 1
-    attributeTierWind: 1
-    weaponGearTypes:
-      - "DAGGER"
-      - "SWORD"
-      - "BOW"
-      - "CROSSBOW"
-    armorGearTypes:
-      - "WIND_ARMOR"
-      - "FIRE_ARMOR"
-    shieldGearTypes:
-      - "BUCKLER"
-    hasDefaultOffhand: true
-    isDefaultOffhandWeapon: true
-    skillOne:
-    skillTwo:
-    skillThree:
-    skillPassive:
-    skillUltimate:
-
+```yml
+color: "DARK_PURPLE"
+description:
+  - "Due to their incredible speed and agility,"
+  - "Rogues are an expert at dealing"
+  - "damage in a short amount of time!"
+classIconCustomModelData: 11
+attributeTierFire: 5
+attributeTierWater: 3
+attributeTierEarth: 6
+attributeTierLightning: 1
+attributeTierWind: 1
+weaponGearTypes:
+  - "DAGGER"
+  - "SWORD"
+  - "BOW"
+  - "CROSSBOW"
+armorGearTypes:
+  - "WIND_ARMOR"
+  - "FIRE_ARMOR"
+shieldGearTypes:
+  - "BUCKLER"
+hasDefaultOffhand: true
+isDefaultOffhandWeapon: true
+skillOne:
+skillTwo:
+skillThree:
+skillPassive:
+skillUltimate:
+```
 ## Breaking down the options
 
 ### 1. color: (String)<br/>
