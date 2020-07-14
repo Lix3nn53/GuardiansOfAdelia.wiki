@@ -21,6 +21,8 @@ Here is an example class configuration file without skills since skill configura
     armorGearTypes:
       - "WIND_ARMOR"
       - "FIRE_ARMOR"
+    shieldGearTypes:
+      - "BUCKLER"
     hasDefaultOffhand: true
     isDefaultOffhandWeapon: true
     skillOne:
