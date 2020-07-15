@@ -27,6 +27,25 @@ shieldGearTypes:
 hasDefaultOffhand: true
 isDefaultOffhandWeapon: true
 skillOne:
+  name: "Poison Arrow"
+  customModelData: 27
+  description:
+    - "Shoot an arrow that poisons target"
+  manaCosts:
+    - 5
+    - 7
+    - 9
+    - 11
+    - 13
+    - 15
+  cooldowns:
+    - 16
+    - 16
+    - 16
+    - 16
+    - 16
+    - 16
+  trigger:
 skillTwo:
 skillThree:
 skillPassive:
@@ -64,5 +83,24 @@ Does player hold a weapon or shield in offhand by default. Default weapon type m
 ### 9. isDefaultOffhandWeapon: (Boolean) (Not Required)<br/>
 Required if hasDefaultOffhand is true. Is default offhand is default weapon? If false default offhand is default shield.
 
-### 10. skill + [One, Two, Three, Passive, Ultimate]: (Skill Configuration) (Not Required)<br/>
+### 10. skill + [One, Two, Three, Passive, Ultimate]: (Configuration) (Not Required)<br/>
 Skills of the class.
+
+### 10.1. name: (String) (Required)<br/>
+Name of the skill.
+
+### 10.2. customModelData: (Integer) (Required)<br/>
+Skill icons are stored in STONE_PICKAXE in GoA resource pack via CustomModelData. Which CustomModelData stores the icon for this skill?
+
+### 10.3. description: (String) (Required)<br/>
+Description of the skill.
+
+### 10.4. manaCosts: (Integer List) (Required)<br/>
+Mana cost of the skill from skill level-1 to skill level-6.
+
+
+### 10.5. cooldowns: (Integer List) (Required)<br/>
+Cooldown of the skill from skill level-1 to skill level-6.
+
+### 10.6. trigger: (Skill Configuration) (Required)<br/>
+SkillComponents to execute.
