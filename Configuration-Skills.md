@@ -60,4 +60,5 @@ Explanation:
 - We start with a SelfTarget because we want to fire the projectile from caster. 
 - Then we fire a projectile(child1) and play skill cast sound effect(child2). 
 - Since the `mustHitToWork` section is true child components of the ProjectileMechanic gets executed only if the projectile hits a target. 
-- The only child of the ProjectileMechanic is the AreaTarget which sets current targets of skill as enemies around the location of projectile hit. - The only child of the AreaTarget is the DamageMechanic which deals damage to the current targets.
+- The only child of the ProjectileMechanic is the AreaTarget which sets current targets of skill as enemies around the location of projectile hit.
+- The only child of the AreaTarget is the DamageMechanic which deals damage to the current targets.
