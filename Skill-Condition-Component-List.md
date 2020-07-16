@@ -1,5 +1,6 @@
 # Condition Components
-
+Link to full list of condition components: https://github.com/Lix3nn53/GuardiansOfAdelia/tree/master/src/main/java/io/github/lix3nn53/guardiansofadelia/guardian/skill/component/condition
+# Configuration Guide
 ## DirectionCondition<br/>
 Checks caster's direction to targets before executing child components.
 ### workWhenInFront: (Boolean)<br/>
