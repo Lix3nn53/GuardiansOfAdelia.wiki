@@ -1,7 +1,7 @@
 # Condition Components
 Link to full list of condition components: https://github.com/Lix3nn53/GuardiansOfAdelia/tree/master/src/main/java/io/github/lix3nn53/guardiansofadelia/guardian/skill/component/condition
-# Configuration Guide
-## DirectionCondition<br/>
+## Configuration Guide
+### DirectionCondition<br/>
 Checks caster's direction to targets before executing child components.<br/>
 ```yml
 workWhenInFront: (Boolean)
@@ -9,7 +9,7 @@ Work when you are `in front of` or `behind` the target?
 ```
 <br/>
 
-## FlagCondition<br/>
+### FlagCondition<br/>
 Flags are stored in entities. They are set or not set.
 Checks targets for a flag before executing child components.
 ```yml
@@ -21,7 +21,7 @@ isUnique: (Boolean)
 Is the flag unique to the skill cast? 
 ```
 
-## HealthCondition<br/>
+### HealthCondition<br/>
 Checks targets for health before executing child components.
 ```yml
 minPercent: (Double between 0 and 1)
@@ -30,7 +30,7 @@ maxPercent: (Double between 0 and 1)
 Upper limit
 ```
 
-## ValueCondition<br/>
+### ValueCondition<br/>
 Values are stored in entities. They are stored in entity in string(key)-integer(value) pairs.
 Checks targets for a value before executing child components.
 ```yml
@@ -41,7 +41,7 @@ Lower limit
 maxValue: (Integer)
 Upper limit
 ```
-## NearbyEntityCondition<br/>
+### NearbyEntityCondition<br/>
 Checks if there is a nearby entity before executing child components.
 ```yml
 entityType: (String)
