@@ -7,8 +7,6 @@ Checks caster's direction to targets before executing child components.<br/>
 workWhenInFront: (Boolean)
 Work when you are `in front of` or `behind` the target?
 ```
-<br/>
-
 ### FlagCondition<br/>
 Flags are stored in entities. They are set or not set.
 Checks targets for a flag before executing child components.
@@ -20,7 +18,6 @@ Work when the flag is set or when the flag is not set?
 isUnique: (Boolean)
 Is the flag unique to the skill cast? 
 ```
-
 ### HealthCondition<br/>
 Checks targets for health before executing child components.
 ```yml
@@ -29,7 +26,6 @@ Lower limit
 maxPercent: (Double between 0 and 1)
 Upper limit
 ```
-
 ### ValueCondition<br/>
 Values are stored in entities. They are stored in entity in string(key)-integer(value) pairs.
 Checks targets for a value before executing child components.
