@@ -15,3 +15,20 @@ Max targets?
 radiusList: (Double List)
 List of radiuses according to skill level
 ```
+
+### ConeTarget<br/>
+Like area target but limited angle.<br/>
+```yml
+allies: (Boolean)
+Include allies?
+enemy: (Boolean)
+Include enemies?
+self: (Boolean)
+Include caster?
+max: (Integer)
+Max targets?
+angleList: (Double List)
+List of angles according to skill level
+rangeList: (Double List)
+List of ranges according to skill level
+```
