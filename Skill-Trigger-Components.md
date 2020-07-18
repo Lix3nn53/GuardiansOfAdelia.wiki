@@ -54,3 +54,10 @@ Executes child components on taking melee or ranged damage, works only for playe
 cooldowns: (Integer List)
 List of cooldowns according to skill level
 ```
+
+### AddPiercingToArrowShootFromCrossbowTrigger<br/>
+Makes arrow shot from crossbow pierce targets.<br/>
+```yml
+piercingLevels: (Integer List)
+List of piercing levels according to skill level (how many targets arrow can pierce)
+```
