@@ -34,7 +34,7 @@ List of ranges according to skill level
 ```
 
 ### FilterCurrentTargets<br/>
-Instead of setting new targets like most target components, effects current targets.<br/>
+Instead of setting a new target list like most target components, effects current targets.<br/>
 ```yml
 allies: (Boolean)
 Include allies?
