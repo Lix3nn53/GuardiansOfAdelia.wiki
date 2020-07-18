@@ -32,3 +32,61 @@ List of angles according to skill level
 rangeList: (Double List)
 List of ranges according to skill level
 ```
+
+### FilterCurrentTargets<br/>
+Instead of setting new targets like most target components, effects current targets.<br/>
+```yml
+allies: (Boolean)
+Include allies?
+enemy: (Boolean)
+Include enemies?
+self: (Boolean)
+Include caster?
+max: (Integer)
+Max targets?
+```
+
+### LocationTarget<br/>
+Creates a invisible target at target block and sets it as new target.<br/>
+```yml
+allies: (Boolean)
+Include allies?
+enemy: (Boolean)
+Include enemies?
+self: (Boolean)
+Include caster?
+max: (Integer)
+Max targets?
+ranges: (Integer List)
+Max range according to skill level
+```
+
+### SelfTarget<br/>
+Sets skill target as caster.<br/>
+```yml
+allies: (Boolean)
+Include allies?
+enemy: (Boolean)
+Include enemies?
+self: (Boolean)
+Include caster?
+max: (Integer)
+Max targets?
+```
+
+### SingleTarget<br/>
+Sets skill target as caster.<br/>
+```yml
+allies: (Boolean)
+Include allies?
+enemy: (Boolean)
+Include enemies?
+self: (Boolean)
+Include caster?
+max: (Integer)
+Max targets?
+ranges: (Integer List)
+Max range according to skill level.
+tolerance: (double)
+A good value is 4.
+```
