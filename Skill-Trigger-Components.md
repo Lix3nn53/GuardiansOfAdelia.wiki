@@ -19,3 +19,45 @@ Executes child components on dealing magic damage, works only for players.<br/>
 cooldowns: (Integer List)
 List of cooldowns according to skill level
 ```
+
+### MeleeAttackTrigger<br/>
+Executes child components on dealing melee damage, works only for players.<br/>
+```yml
+cooldowns: (Integer List)
+List of cooldowns according to skill level
+```
+
+### RangedAttackTrigger<br/>
+Executes child components on dealing ranged damage, works only for players.<br/>
+```yml
+cooldowns: (Integer List)
+List of cooldowns according to skill level
+```
+
+### TookMagicalDamageTrigger<br/>
+Executes child components on taking magical damage, works only for players.<br/>
+```yml
+cooldowns: (Integer List)
+List of cooldowns according to skill level
+```
+
+### TookMeleeDamageTrigger<br/>
+Executes child components on taking melee damage, works only for players.<br/>
+```yml
+cooldowns: (Integer List)
+List of cooldowns according to skill level
+```
+
+### TookRangedDamageTrigger<br/>
+Executes child components on taking ranged damage, works only for players.<br/>
+```yml
+cooldowns: (Integer List)
+List of cooldowns according to skill level
+```
+
+### TookPhysicalDamageTrigger<br/>
+Executes child components on taking melee or ranged damage, works only for players.<br/>
+```yml
+cooldowns: (Integer List)
+List of cooldowns according to skill level
+```
