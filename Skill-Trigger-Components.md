@@ -48,13 +48,6 @@ cooldowns: (Integer List)
 List of cooldowns according to skill level
 ```
 
-### TookRangedDamageTrigger<br/>
-Executes child components on taking ranged damage, works only for players.<br/>
-```yml
-cooldowns: (Integer List)
-List of cooldowns according to skill level
-```
-
 ### TookPhysicalDamageTrigger<br/>
 Executes child components on taking melee or ranged damage, works only for players.<br/>
 ```yml
