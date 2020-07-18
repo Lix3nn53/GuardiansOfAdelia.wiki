@@ -2,7 +2,7 @@
 Full list: https://github.com/Lix3nn53/GuardiansOfAdelia/tree/master/src/main/java/io/github/lix3nn53/guardiansofadelia/guardian/skill/component/target
 ## Configuration Guide
 ### AreaTarget<br/>
-Sets targets of child components as nearby targets.<br/>
+Sets skills' target list as nearby targets.<br/>
 ```yml
 allies: (Boolean)
 Include allies?
@@ -47,7 +47,7 @@ Max targets?
 ```
 
 ### LocationTarget<br/>
-Creates a invisible target at target block and sets it as new target.<br/>
+Creates a invisible target at target block and sets it as skills' target list.<br/>
 ```yml
 allies: (Boolean)
 Include allies?
@@ -62,7 +62,7 @@ Max range according to skill level
 ```
 
 ### SelfTarget<br/>
-Sets skill target as caster.<br/>
+Sets skills' target list as caster.<br/>
 ```yml
 allies: (Boolean)
 Include allies?
@@ -75,7 +75,7 @@ Max targets?
 ```
 
 ### SingleTarget<br/>
-Sets skill target as caster.<br/>
+Sets skills' target list as a single target caster is looking at.<br/>
 ```yml
 allies: (Boolean)
 Include allies?
