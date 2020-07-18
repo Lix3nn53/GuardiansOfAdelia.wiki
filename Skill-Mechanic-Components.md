@@ -2,7 +2,7 @@
 Full list: https://github.com/Lix3nn53/GuardiansOfAdelia/tree/master/src/main/java/io/github/lix3nn53/guardiansofadelia/guardian/skill/component/mechanic
 ## Configuration Guide
 ### DamageMechanic<br/>
-Deal damage to current skill targets
+Deal damage to current targets
 ```yml
 damageType: (String)
 Possible values: MAGIC, MELEE, RANGED
