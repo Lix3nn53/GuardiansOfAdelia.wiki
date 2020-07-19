@@ -1,11 +1,22 @@
 # Mechanic Components
 Full list: https://github.com/Lix3nn53/GuardiansOfAdelia/tree/master/src/main/java/io/github/lix3nn53/guardiansofadelia/guardian/skill/component/mechanic
 ## Configuration Guide
+### BuffMechanic<br/>
+Works only on players
+```yml
+buffType: (String)
+Possible values = PHYSICAL_DAMAGE, PHYSICAL_DEFENSE, MAGIC_DAMAGE, MAGIC_DEFENSE, CRIT_DAMAGE, CRIT_CHANCE
+multipliers: (Double List)
+List of buff multipliers(between 0 and 1) according to skill level
+ticks: (Integer List)
+How long does it last according to skill level? (20 ticks == 1 second)
+```
+
 ### DamageMechanic<br/>
 Deal damage to current targets
 ```yml
 damageType: (String)
-Possible values: MAGIC, MELEE, RANGED
+Possible values = MAGIC, MELEE, RANGED
 damageList: (Double List)
 List of damages according to skill level
 ```
@@ -46,7 +57,7 @@ How long the effect lasts? (20 ticks == 1 second)
 Launch targets
 ```yml
 relative: (String)
-Possible values: CASTER, BETWEEN, TARGET
+Possible values = CASTER, BETWEEN, TARGET
 forwardSpeedList: (Double List)
 List of forward push according to skill level, negative to push backwards
 upwardSpeedList: (Double List)
@@ -75,7 +86,7 @@ msg
 Add potion effect to targets
 ```yml
 potionEffectType: (String)
-Possible values: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html
+Possible values = https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html
 tickList: (Integer List)
 List of duration according to skill level (20 ticks == 1 second)
 amplifierList: (Integer List)
@@ -86,7 +97,7 @@ List of amplifier according to skill level
 Push current targets
 ```yml
 pushType: (String)
-Possible values: FIXED, INVERSE, SCALED
+Possible values = FIXED, INVERSE, SCALED
 speedList: (Double List)
 List of push speed according to skill level
 centerSelf: (Boolean)
@@ -97,7 +108,7 @@ Center self or first target in target list?
 Play sound at target locations
 ```yml
 goaSound: (String)
-Possible values: https://github.com/Lix3nn53/GuardiansOfAdelia/blob/master/src/main/java/io/github/lix3nn53/guardiansofadelia/sounds/GoaSound.java
+Possible values = https://github.com/Lix3nn53/GuardiansOfAdelia/blob/master/src/main/java/io/github/lix3nn53/guardiansofadelia/sounds/GoaSound.java
 ```
 
 ### TauntMechanic<br/>
