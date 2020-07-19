@@ -1,0 +1,129 @@
+# Mechanic Components
+Full list: https://github.com/Lix3nn53/GuardiansOfAdelia/tree/master/src/main/java/io/github/lix3nn53/guardiansofadelia/guardian/skill/component/mechanic
+## Configuration Guide
+### DamageMechanic<br/>
+Deal damage to current targets
+```yml
+damageType: (String)
+Possible values: MAGIC, MELEE, RANGED
+damageList: (Double List)
+List of damages according to skill level
+```
+
+### DelayMechanic<br/>
+Wait before executing child components
+```yml
+ticks: (Integer)
+How long to wait in ticks? (20 ticks == 1 second)
+```
+
+### FireMechanic<br/>
+Sets targets on fire
+```yml
+ticks: (Integer)
+How long the effect lasts? (20 ticks == 1 second)
+```
+
+### HealMechanic<br/>
+Heal current targets
+```yml
+healAmountList: (Integer List)
+List of heal amounts according to skill level
+healPercentList: (Double List)
+List of heal percent according to skill level
+```
+
+### HoloMessageMechanic<br/>
+Message bubble that follows target
+```yml
+message: (String)
+Message
+durationTicks: (Integer)
+How long the effect lasts? (20 ticks == 1 second)
+```
+
+### LaunchMechanic<br/>
+Launch targets
+```yml
+relative: (String)
+Possible values: CASTER, BETWEEN, TARGET
+forwardSpeedList: (Double List)
+List of forward push according to skill level, negative to push backwards
+upwardSpeedList: (Double List)
+List of upward push according to skill level, negative to push down
+rightSpeedList: (Double List)
+List of right push according to skill level, negative to push left
+```
+
+### ManaMechanic<br/>
+Restore mana
+```yml
+healAmountList: (Integer List)
+List of heal amounts according to skill level
+healPercentList: (Double List)
+List of heal percent according to skill level
+```
+
+### MessageMechanic<br/>
+Send chat message
+```yml
+message: (String)
+msg
+```
+
+### PotionEffectMechanic<br/>
+Add potion effect to targets
+```yml
+potionEffectType: (String)
+Possible values: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html
+tickList: (Integer List)
+List of duration according to skill level (20 ticks == 1 second)
+amplifierList: (Integer List)
+List of amplifier according to skill level
+```
+
+### PushMechanic<br/>
+Push current targets
+```yml
+pushType: (String)
+Possible values: FIXED, INVERSE, SCALED
+speedList: (Double List)
+List of push speed according to skill level
+centerSelf: (Boolean)
+Center self or first target in target list?
+```
+
+### SoundMechanic<br/>
+Play sound at target locations
+```yml
+goaSound: (String)
+Possible values: https://github.com/Lix3nn53/GuardiansOfAdelia/blob/master/src/main/java/io/github/lix3nn53/guardiansofadelia/sounds/GoaSound.java
+```
+
+### TauntMechanic<br/>
+Taunt current targets, does not work on players.
+```yml
+No options
+```
+
+### WarpMechanic<br/>
+Teleport
+```yml
+throughWalls: (boolean)
+Teleport through walls?
+forwardList: (Double List)
+List of forward according to skill level, negative to teleport backwards
+upwardList: (Double List)
+List of upward according to skill level, negative to teleport down
+rightList: (Double List)
+List of right according to skill level, negative to teleport left
+```
+
+### WarpTargetMechanic<br/>
+Teleport to an entity. If both values are true, targets replace locations with caster.
+```yml
+toTarget: (Boolean)
+Teleport caster to first target in target list?
+toCaster: (Boolean)
+Teleport targets to caster
+```
