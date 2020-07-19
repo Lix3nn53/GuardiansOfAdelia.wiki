@@ -53,6 +53,38 @@ durationTicks: (Integer)
 How long the effect lasts? (20 ticks == 1 second)
 ```
 
+### ImmunityMechanic<br/>
+Gain immunity against a damage cause
+```yml
+damageCause: (String)
+Possible values = https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html
+ticks: (List Integer) (Not Required)
+How long the effect lasts? (20 ticks == 1 second) If you dont enter this section, effect is permanent.
+```
+
+### ImmunityRemoveMechanic<br/>
+Remove immunity against a damage cause
+```yml
+damageCause: (String)
+Possible values = https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html
+delay: (Integer)
+Delay before removing? (20 ticks == 1 second)
+```
+
+### InvincibleMechanic<br/>
+Gain immunity against all damage causes
+```yml
+ticks: (List Integer) (Not Required)
+How long the effect lasts? (20 ticks == 1 second) If you dont enter this section, effect is permanent.
+```
+
+### InvincibleRemoveMechanic<br/>
+Remove invincible
+```yml
+delay: (Integer)
+Delay before removing? (20 ticks == 1 second)
+```
+
 ### LaunchMechanic<br/>
 Launch targets
 ```yml
