@@ -170,3 +170,28 @@ Teleport caster to first target in target list?
 toCaster: (Boolean)
 Teleport targets to caster
 ```
+
+## StatusEffectMechanics<br/>
+
+### DisarmMechanic<br/>
+Targets cant deal damage with normal attacks
+```yml
+durations: (Integer List)
+List of durations according to skill level in ticks (20 ticks = 1 second)
+```
+
+### RootMechanic<br/>
+Targets cant move
+```yml
+durations: (Integer List)
+List of durations according to skill level in ticks (20 ticks = 1 second)
+lockY: (boolean)
+Disable jumping for players
+```
+
+### SilenceMechanic<br/>
+Targets cant use skills
+```yml
+durations: (Integer List)
+List of durations according to skill level in ticks (20 ticks = 1 second)
+```
