@@ -171,7 +171,7 @@ toCaster: (Boolean)
 Teleport targets to caster
 ```
 
-## StatusEffectMechanics<br/>
+## Status Effect Mechanics<br/>
 
 ### DisarmMechanic<br/>
 Targets cant deal damage with normal attacks
