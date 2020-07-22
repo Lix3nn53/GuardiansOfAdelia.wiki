@@ -28,6 +28,17 @@ ticks: (Integer)
 How long to wait in ticks? (20 ticks == 1 second)
 ```
 
+### DisguiseMechanic<br/>
+Disguise a target, usually used with `disarm` and `silence` mechanics.
+```yml
+disguiseType: (String)
+Possible values = https://github.com/libraryaddict/LibsDisguises/blob/master/src/main/java/me/libraryaddict/disguise/disguisetypes/DisguiseType.java
+isAdult: (Boolean)
+is adult?
+ticks: (Integer List)
+How long does it last according to skill level? (20 ticks == 1 second)
+```
+
 ### FireMechanic<br/>
 Sets targets on fire
 ```yml
