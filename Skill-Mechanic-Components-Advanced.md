@@ -3,22 +3,28 @@ Configuration guide for advanced mechanic components.
 
 Full list: https://github.com/Lix3nn53/GuardiansOfAdelia/tree/master/src/main/java/io/github/lix3nn53/guardiansofadelia/guardian/skill/component/mechanic
 ## Configuration Guide
-### DisguiseMechanic<br/>
-Disguise a target, usually used with `disarm` and `silence` mechanics.
+## Flags
+Flags are keywords that stored in an entity. You can store flags in caster or target and check them later to do other stuff.
+
+### FlagSetMechanic<br/>
+Stores a flag in target entity.
 ```yml
-disguiseType: (String)
-Possible values = https://github.com/libraryaddict/LibsDisguises/blob/master/src/main/java/me/libraryaddict/disguise/disguisetypes/DisguiseType.java
-isAdult: (Boolean)
-is adult?
-ticks: (Integer List)
-How long does it last according to skill level? (20 ticks == 1 second)
+key: (String)
+Key of the flag.
+isUniqueCast: (Boolean)
+Is key unique to this skill cast or not? Flags are not unique to caster so 2 casters can store same key with same skill cast number in one target entity.
+ticks: (Integer List) (Not Required)
+Infinite if not defined. How long does it last according to skill level? (20 ticks == 1 second)
 ```
 
-### DamageMechanic<br/>
-Deal damage to current targets
+### FlagRemoveMechanic<br/>
+Removes a flag from target.
 ```yml
-damageType: (String)
-Possible values = MAGIC, MELEE, RANGED
-damageList: (Double List)
-List of damages according to skill level
+key: (String)
+Key of the flag.
+isUniqueCast: (Boolean)
+Is key unique to this skill cast or not? Flags are not unique to caster so 2 casters can store same key with same skill cast number in one target entity.
 ```
+
+### FlagCondition
+https://github.com/Lix3nn53/GuardiansOfAdelia/wiki/Skill-Condition-Components#flagcondition
