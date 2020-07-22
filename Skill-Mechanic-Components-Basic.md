@@ -114,7 +114,7 @@ Delay before removing? (20 ticks == 1 second)
 ```
 
 ### LaunchMechanic<br/>
-Launch targets
+Launch targets. If you dont want launched targets to take damage it is suggested that you use this with `ImmunityMechanic` with `FALL` as `damageCause`. To remove `ImmunityMechanic` use `LandTrigger` with `ImmunityRemoveMechanic`.
 ```yml
 relative: (String)
 Possible values = CASTER, BETWEEN, TARGET
