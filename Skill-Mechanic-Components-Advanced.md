@@ -35,7 +35,7 @@ Stores a key-value pair in a target. Overrides old value if exists.
 ```yml
 key: (String)
 Key of the value.
-value: (Integer )
+value: (Integer)
 Value of the value.
 ```
 
@@ -52,7 +52,8 @@ Value to add to value of value.
 https://github.com/Lix3nn53/GuardiansOfAdelia/wiki/Skill-Condition-Components#valuecondition
 
 ## Other
-Other advanced mechanic components. 
+Other advanced mechanic components.
+
 ### SpawnEntityMechanic<br/>
 Spawn entity.
 ```yml
@@ -71,6 +72,15 @@ Save entities according to cast number in caster?
 Some skill components can create entities and save them according to skill cast number in casters. This mechanic removes all saved entities.
 ```yml
 No options
+```
+
+### RepeatMechanic<br/>
+Repeat execution child components in periods.
+```yml
+repetitions: (Integer List) 
+How many repetitions according to skill level? (20 ticks == 1 second)
+period: (Integer)
+Time between repetitions in ticks. (20 ticks == 1 second)
 ```
 
 ### RepeatCancelMechanic<br/>
