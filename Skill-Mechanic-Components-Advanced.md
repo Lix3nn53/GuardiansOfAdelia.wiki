@@ -28,3 +28,27 @@ Is key unique to this skill cast or not? Flags are not unique to caster so 2 cas
 
 ### FlagCondition
 https://github.com/Lix3nn53/GuardiansOfAdelia/wiki/Skill-Condition-Components#flagcondition
+
+## Values
+Values are just like flags but with an extra feature, they are not just keys like flags, they are keys and values. You can store a key and value to a target and check for the key and its value later.
+
+### ValueSetMechanic<br/>
+Stores a key-value pair in a target. Overrides old value if exists.
+```yml
+key: (String)
+Key of the value.
+value: (Integer )
+Value of the value.
+```
+
+### ValueAddMechanic<br/>
+Adds to value of key-value pair stored in a target. Creates new key-value if key does not exist in entity.
+```yml
+key: (String)
+Key of the value.
+valueToAdd: (Boolean)
+Value to add to value of value.
+```
+
+### ValueCondition
+https://github.com/Lix3nn53/GuardiansOfAdelia/wiki/Skill-Condition-Components#valuecondition
