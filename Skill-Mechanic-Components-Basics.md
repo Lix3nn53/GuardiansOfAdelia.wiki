@@ -55,6 +55,21 @@ healPercentList: (Double List)
 List of heal percent according to skill level
 ```
 
+### HologramMechanic<br/>
+Create an invisible armor stand entity.
+```yml
+helmetType: (String)
+Possible values = https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+customModelData: (Integer)
+Custom model data in resource pack
+durations: (Integer List)
+How long does it last according to skill level? (20 ticks == 1 second)
+displayText: (String) (Not Required)
+Text to display as hologram name
+save: (boolean) (Not Required)
+Save entity in skill cast data to call later?
+```
+
 ### HoloMessageMechanic<br/>
 Message bubble that follows target
 ```yml
