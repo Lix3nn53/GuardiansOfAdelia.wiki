@@ -5,7 +5,6 @@ Full list: https://github.com/Lix3nn53/GuardiansOfAdelia/tree/master/src/main/ja
 ## Configuration Guide
 ## Flags
 Flags are keywords that stored in an entity. You can store flags in caster or target and check them later to do other stuff.
-
 ### FlagSetMechanic<br/>
 Stores a flag in target entity.
 ```yml
@@ -31,7 +30,6 @@ https://github.com/Lix3nn53/GuardiansOfAdelia/wiki/Skill-Condition-Components#fl
 
 ## Values
 Values are just like flags but with an extra feature, they are not just keys like flags, they are keys and values. You can store a key and value to a target and check for the key and its value later.
-
 ### ValueSetMechanic<br/>
 Stores a key-value pair in a target. Overrides old value if exists.
 ```yml
@@ -52,3 +50,32 @@ Value to add to value of value.
 
 ### ValueCondition
 https://github.com/Lix3nn53/GuardiansOfAdelia/wiki/Skill-Condition-Components#valuecondition
+
+## Other
+Other advanced mechanic components. 
+### SpawnEntityMechanic<br/>
+Spawn entity.
+```yml
+adeliaEntityList: (String List)
+List of entity types to spawn.
+Possible values = While creating an entity in configs you determine a key. This is where you use those keys.
+amountPerSpawn: (Integer)
+Amount of entity to spawn for each entity type.
+durations: (Integer List) (Not Required)
+If you dont enter this section, entities are permanent. How long does entities stay alive according to skill level? (20 ticks == 1 second)
+save: (Boolean)
+Save entities according to cast number in caster?
+```
+
+### RemoveSavedEntities<br/>
+Some skill components can create entities and save them according to skill cast number in casters. This mechanic removes all saved entities.
+```yml
+No options
+```
+
+### RepeatCancelMechanic<br/>
+Some skill components can start repeating tasks which are stored according to skill cast number in casters. This mechanics cancels all stored repeating tasks.
+```yml
+No options
+```
+
