@@ -26,6 +26,7 @@ particleArrangement: (string) (if particleType entered)
 Possible values = CIRCLE, SPHERE, HEMISPHERE
 particleRadius: (double) (if particleType entered)
 dustColor: (integer) (if particleType entered) (not required)
+Only for REDSTONE type particles.
 Examples: WHITE = 16777215, SILVER = 12632256, GRAY = 8421504, BLACK = 0, RED = 16711680, MAROON = 8388608, YELLOW = 16776960, OLIVE = 8421376, LIME = 65280, GREEN = 32768, AQUA = 65535, TEAL = 32896, BLUE = 255, NAVY = 128, FUCHSIA = 16711935, PURPLE = 8388736, ORANGE = 16753920
 dustSize: (integer) (if particleType && dustColor entered)
 isProjectileInvisible: (boolean) (not required)
@@ -201,4 +202,38 @@ trigger:
       child3:
         componentType: "SoundMechanic"
         goaSound: "SKILL_ARROW_RAIN"
+```
+
+### ParticleMechanic<br/>
+Play a particle effect.
+```yml
+type: (String)
+Possible values = https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html
+radius: (double)
+amount: (integer)
+particleArrangement: (string) (not required)
+Possible values = CIRCLE, SPHERE, HEMISPHERE
+upward: (double) (not required)
+dustColor: (integer) (not required)
+Only for REDSTONE type particles.
+Examples: WHITE = 16777215, SILVER = 12632256, GRAY = 8421504, BLACK = 0, RED = 16711680, MAROON = 8388608, YELLOW = 16776960, OLIVE = 8421376, LIME = 65280, GREEN = 32768, AQUA = 65535, TEAL = 32896, BLUE = 255, NAVY = 128, FUCHSIA = 16711935, PURPLE = 8388736, ORANGE = 16753920
+dustSize: (integer) (required if dustColor entered)
+```
+
+### ParticleAnimationMechanic<br/>
+Repeat a particle effect on target.
+```yml
+frequency: (integer)
+repeatAmount: (Integer List)
+type: (String)
+Possible values = https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html
+radius: (double)
+amount: (integer)
+particleArrangement: (string) (not required)
+Possible values = CIRCLE, SPHERE, HEMISPHERE
+upward: (double) (not required)
+dustColor: (integer) (not required)
+Only for REDSTONE type particles.
+Examples: WHITE = 16777215, SILVER = 12632256, GRAY = 8421504, BLACK = 0, RED = 16711680, MAROON = 8388608, YELLOW = 16776960, OLIVE = 8421376, LIME = 65280, GREEN = 32768, AQUA = 65535, TEAL = 32896, BLUE = 255, NAVY = 128, FUCHSIA = 16711935, PURPLE = 8388736, ORANGE = 16753920
+dustSize: (integer) (required if dustColor entered)
 ```
