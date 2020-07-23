@@ -6,7 +6,8 @@ Skills are created by combining SkillComponents. There are 4 types of SkillCompo
 - Target: Adds new targets to list of targets.
 - Trigger: Listens an action and executes its child components on that action.
 
-I will explain how it works through an example skill, Fireball:
+## Examples
+### Fireball
 ```yml
 componentType: "SelfTarget"
 child1:
