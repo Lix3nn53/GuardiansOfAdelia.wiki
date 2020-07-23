@@ -1,4 +1,3 @@
-# Target Components
 Full list: https://github.com/Lix3nn53/GuardiansOfAdelia/tree/master/src/main/java/io/github/lix3nn53/guardiansofadelia/guardian/skill/component/target
 ## Configuration Guide
 ### AreaTarget<br/>
