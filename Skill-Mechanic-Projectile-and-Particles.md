@@ -1,4 +1,4 @@
-# Mechanic Components Basic
+# Mechanic Components Projectile and Particles
 Configuration guide for projectile and particle mechanic components.
 
 Full list: https://github.com/Lix3nn53/GuardiansOfAdelia/tree/master/src/main/java/io/github/lix3nn53/guardiansofadelia/guardian/skill/component/mechanic
