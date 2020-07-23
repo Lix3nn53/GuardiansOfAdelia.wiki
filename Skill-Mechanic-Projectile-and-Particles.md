@@ -8,6 +8,29 @@ Launch a projectile
 ```yml
 projectileClass: (String)
 Possible values(23/07/2020) = AbstractArrow, Arrow, DragonFireball, Egg, EnderPearl, Fireball, Firework, FishHook, LargeFireball, LingeringPotion, LlamaSpit, ShulkerBullet, SizedFireball, SmallFireball, Snowball, SpectralArrow, SplashPotion, ThrowableProjectile, ThrownExpBottle, ThrownPotion, TippedArrow, Trident, WitherSkull
+spreadType: (String) 
+Possible values = CONE, HORIZONTAL_CONE, RAIN
+speed: (double)
+amountList: (Integer List)
+angle: (double)
+right: (double)
+upward: (double)
+forward: (double)
+range: (double)
+mustHitToWork: (boolean)
+radius: (double) (rain type only)
+height: (double) (rain type only)
+particleType: (string) (not required)
+Possible values = https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html
+particleArrangement: (string) (if particleType entered)
+Possible values = CIRCLE, SPHERE, HEMISPHERE
+particleRadius: (double) (if particleType entered)
+dustColor: (integer) (if particleType entered) (not required)
+Examples: WHITE = 16777215, SILVER = 12632256, GRAY = 8421504, BLACK = 0, RED = 16711680, MAROON = 8388608, YELLOW = 16776960, OLIVE = 8421376, LIME = 65280, GREEN = 32768, AQUA = 65535, TEAL = 32896, BLUE = 255, NAVY = 128, FUCHSIA = 16711935, PURPLE = 8388736, ORANGE = 16753920
+dustSize: (integer) (if particleType && dustColor entered)
+isProjectileInvisible: (boolean) (not required)
+addCasterAsFirstTargetIfHitSuccess: (boolean) (not required)
+addCasterAsSecondTargetIfHitFail: (boolean) (not required)
 ```
 
 ### Example single projectile skill, Poison Arrow
