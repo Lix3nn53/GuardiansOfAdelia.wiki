@@ -10,7 +10,8 @@ projectileClass: (String)
 Possible values(23/07/2020) = AbstractArrow, Arrow, DragonFireball, Egg, EnderPearl, Fireball, Firework, FishHook, LargeFireball, LingeringPotion, LlamaSpit, ShulkerBullet, SizedFireball, SmallFireball, Snowball, SpectralArrow, SplashPotion, ThrowableProjectile, ThrownExpBottle, ThrownPotion, TippedArrow, Trident, WitherSkull
 ```
 
-### Example single projectile skill, Poison Arrow:
+### Example single projectile skill, Poison Arrow
+This skill launches an arrow with green particle trail. If you are not adding a target component as child of ProjectileMechanic then you should add FilterCurrentTargets mechanic as first child.
 ```yml
 trigger:
   componentType: "SelfTarget"
@@ -77,7 +78,8 @@ trigger:
     goaSound: "SKILL_POISON_ARROW"
 ```
 
-### Example rain type projectile skill, Make It Rain.
+### Example rain type projectile skill, Make It Rain
+This skill makes arrow rain from above and repeats it accoring to skill level. The confusing thing of this skill is, there are two projectile mechanics: one is for the visuals, one is for the mechanic. The reason for that rain type projectile rarely hit any target, so we fire 12 arrows for the visuals but only one for the mechanic. Then we add AreaTarget as first child of the ProjectileMechanic with one arrow so we have properly working aoe skill.
 ```yml
 trigger:
   componentType: "SelfTarget"
