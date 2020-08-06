@@ -125,9 +125,9 @@ child1:
 And here is the execution order for Soul Swipe example: <br/>
 ![SoulSwipe](https://i.imgur.com/q4mVAlU.png) <br/>
 Explanation:
-- We start with a SelfTarget because we want center of area to be caster. 
-- Then we use an AreaTarget to target nearby enemies. Child components will be executed for each nearby enemy, instead of first SelfTarget. We override the target list and pass them to child components.
+- We start with a SelfTarget because we want center of child AreaTarget to be caster. 
+- Then we use an AreaTarget to target nearby enemies. We override the current target list(SelftTarget(caster)) and pass new list to child components. Child components will be executed for each nearby enemy.
 - Child 1 of AreaTarget is DamageMechanic which deals damage to targets.
-- Child 2 of AreaTarget is SelfTarget with HealMechanic. We are override AreaTarget and pass SelfTarget(caster) to child mechanic(s) which is HealMechanic.
+- Child 2 of AreaTarget is SelfTarget with HealMechanic. We override the current target list(AreaTarget(enemies)) and pass new list to child components. Child components(HealMechanic) will be executed for caster.
 - Child 3 of AreaTarget is SoundMechanic which plays sound at each target.
 - Child 4 of AreaTarget is Particlemechanic which plays particle at each target.
