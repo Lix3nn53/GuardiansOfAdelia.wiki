@@ -63,3 +63,70 @@ Explanation:
 - Since the `mustHitToWork` section is true child components of the ProjectileMechanic gets executed only if the projectile hits a target. 
 - The only child of the ProjectileMechanic is the AreaTarget which sets current targets of skill as enemies around the location of projectile hit.
 - The only child of the AreaTarget is the DamageMechanic which deals damage to the current targets.
+
+### Soul Swipe
+```yml
+componentType: "SelfTarget"
+child1:
+  componentType: "AreaTarget"
+  allies: false
+  enemy: true
+  self: false
+  max: 10
+  radiusList:
+    - 4.5
+    - 4.75
+    - 5
+    - 5.25
+    - 5.5
+    - 6
+  child1:
+    componentType: "DamageMechanic"
+    damageType: "MAGIC"
+    damageList:
+      - 20
+      - 50
+      - 200
+      - 325
+      - 450
+      - 720
+  child2:
+    componentType: "SelfTarget"
+    child1:
+      componentType: "HealMechanic"
+      healAmountList: 
+        - 0
+        - 0
+        - 0
+        - 0
+        - 0
+        - 0
+      healPercentList:
+        - 3
+        - 5
+        - 7
+        - 8
+        - 11
+        - 15
+  child3:
+    componentType: "SoundMechanic"
+    goaSound: "SKILL_VOID_SIGNAL"
+  child4:
+    componentType: "ParticleMechanic"
+    type: "REDSTONE"
+    radius: 2.4
+    amount: 9
+    upward: 0.5
+    dustColor: 1048619
+    dustSize: 2
+    particleArrangement: "SPHERE"
+```
+
+And here is the execution order for Soul Swipe example: <br/>
+![SoulSwipe](https://i.imgur.com/q4mVAlU.png) <br/>
+Explanation:
+- We start with a SelfTarget because we want to fire the projectile from caster. 
+- Then we fire a projectile(child1) and play skill cast sound effect(child2). 
+- Since the `mustHitToWork` section is true child components of the ProjectileMechanic gets executed only if the projectile hits a target. 
+- The only child of the ProjectileMechanic is the AreaTarget which sets current targets of skill as enemies around the location of projectile hit.
+- The only child of the AreaTarget is the DamageMechanic which deals damage to the current targets.
