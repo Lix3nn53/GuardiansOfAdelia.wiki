@@ -32,15 +32,13 @@ ID of required quests to be able to accept this quest.
 advancementMaterial: (String)
 Material to use in the advancements we show on events about this quest. (like accept, complete, turn in)
 task + order: (Task Section)
-Guide about Task Section: 
+Guide about Task Section =>
 itemPrize + order: (Item Prize Section) (not required)
-Guide about Item Prize Section: 
+Guide about Item Prize Section =>
 onAcceptAction + order: (Quest Action Section) (not required)
-Guide about Action Section: 
 onCompleteAction + order: (Quest Action Section) (not required)
-Guide about Action Section: 
 onTurnInAction + order: (Quest Action Section) (not required)
-Guide about Action Section: 
+Guide about Action Section =>
 ```
 ### Example Quest Set
 ```yml
