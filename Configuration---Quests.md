@@ -42,7 +42,7 @@ Guide about Action Section:
 onTurnInAction + order: (Quest Action Section) (not required)
 Guide about Action Section: 
 ```
-### Example
+### Example Quest Set
 ```yml
 quest1:
   questID: 1
