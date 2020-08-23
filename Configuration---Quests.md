@@ -44,8 +44,7 @@ Guide about Action Section:
 ```
 ### Example
 ```yml
-count: 2
-i1:
+quest1:
   questID: 1
   npcToTakeFrom: 0
   npcToComplete: 9
@@ -65,7 +64,7 @@ i1:
   expPrize: 0
   requiredLevel: 90
   advancementMaterial: "RED_NETHER_BRICKS"
-i2:
+quest2:
   questID: 2
   npcToTakeFrom: 9
   npcToComplete: 10
