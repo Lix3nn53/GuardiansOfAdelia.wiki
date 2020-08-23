@@ -33,8 +33,8 @@ advancementMaterial: (String)
 Material to use in the advancements we show on events about this quest. (like accept, complete, turn in)
 task + order: (Task Section)
 Guide about Task Section => https://github.com/Lix3nn53/GuardiansOfAdelia/wiki/Configuration---Quest-Tasks
-itemPrize + order: (Item Prize Section) (not required)
-Guide about Item Prize Section =>
+itemPrize + order: (ItemReference Section) (not required)
+Guide about ItemReference Section =>
 onAcceptAction + order: (Quest Action Section) (not required)
 onCompleteAction + order: (Quest Action Section) (not required)
 onTurnInAction + order: (Quest Action Section) (not required)
