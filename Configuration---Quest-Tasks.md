@@ -35,7 +35,7 @@ Amount of ingredient needed to finish this task
 mobKey: (String)
 Mob to give items to
 item: (ItemReference Section)
-Guide on ItemReference Section =>
+Guide on ItemReference Section => https://github.com/Lix3nn53/GuardiansOfAdelia/wiki/Configuration---Item-Reference
 amountNeeded: (Integer)
 Amount of items to gift to finish this task
 ```
