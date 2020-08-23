@@ -64,3 +64,14 @@ z of location
 blockMaterial: (String)
 Material of the block player needs to right click to finish this task. (Maybe change to detect by move?)
 ```
+# Example
+```yml
+task1:
+  taskType: "TaskKill"
+  mobKey: "TUTORIAL_1"
+  amountNeeded: 5
+task2:
+  taskType: "TaskDealDamage"
+  mobKey: "TUTORIAL_BOSS"
+  damageNeeded: 200
+```
