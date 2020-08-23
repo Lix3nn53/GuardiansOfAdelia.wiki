@@ -34,11 +34,11 @@ Material to use in the advancements we show on events about this quest. (like ac
 task + order: (Task Section)
 Guide about Task Section => https://github.com/Lix3nn53/GuardiansOfAdelia/wiki/Configuration---Quest-Tasks
 itemPrize + order: (ItemReference Section) (not required)
-Guide about ItemReference Section =>
+Guide about ItemReference Section => https://github.com/Lix3nn53/GuardiansOfAdelia/wiki/Configuration---Item-Reference
 onAcceptAction + order: (Quest Action Section) (not required)
 onCompleteAction + order: (Quest Action Section) (not required)
 onTurnInAction + order: (Quest Action Section) (not required)
-Guide about Action Section =>
+Guide about Action Section => https://github.com/Lix3nn53/GuardiansOfAdelia/wiki/Configuration-Quest-Actions
 ```
 ### Example Quest Set
 ```yml
