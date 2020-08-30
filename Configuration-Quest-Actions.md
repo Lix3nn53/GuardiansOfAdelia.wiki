@@ -3,7 +3,7 @@ Guide to task sections used in quest configs. A quest is completed when all of i
 ## Configuration Guide
 ```yml
 actionType: (String)
-full list: https://github.com/Lix3nn53/GuardiansOfAdelia/tree/master/src/main/java/io/github/lix3nn53/guardiansofadelia/quests/actions
+full list -> https://github.com/Lix3nn53/GuardiansOfAdelia/tree/master/src/main/java/io/github/lix3nn53/guardiansofadelia/quests/actions
 ```
 Rest of the attributes you need to add here is depends on the actionType. So here is one by one configuration guide:
 ### ClearPotionEffectAction
@@ -23,13 +23,13 @@ Guide on ItemReference Section => https://github.com/Lix3nn53/GuardiansOfAdelia/
 ### GiveWeaponAction
 ```yml
 gearLevel: (Integer)
-Gear level of item:
+Gear level of item ->
 0 -> 1-9 levels
 1 -> 10-19 levels
 2 -> 20-29 levels
 ...
 itemTier: (String)
-one of these values: COMMON, RARE, MYSTIC, LEGENDARY;
+one of these values -> COMMON, RARE, MYSTIC, LEGENDARY;
 itemTag: (String)
 Item tag
 ```
