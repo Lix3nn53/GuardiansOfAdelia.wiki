@@ -119,3 +119,14 @@ name: (String)
 reqLevel: (Integer)
 amount: (Integer)
 ```
+### Basic
+This type of items has no utility or stats.
+```yml
+material: (String)
+one of -> https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+name: (String)
+Item name
+lore: (String List)
+Item lore
+customModelData: (Integer) (not required)
+```
