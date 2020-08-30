@@ -11,8 +11,8 @@ keyOfMobsItemDropsFrom: (String List)
 Key of the mobs that will drop quest items
 chance: (Double)
 Chance to drop on mob death
-questNoOfItem: (Integer)
-Currently quest items are hardcoded. So they are prebuilt items, you can choose them by writing their item no in this section.
+itemDrop: (Item Reference)
+Guide for item reference section -> https://github.com/Lix3nn53/GuardiansOfAdelia/wiki/Configuration---Item-Reference
 amountNeeded: (Integer)
 Amount of items needed to finish this task
 ```
