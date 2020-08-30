@@ -103,8 +103,19 @@ Uses before item gets destroyed
 ```
 ### TeleportScroll
 ```yml
-teleportScroll: (enum)
-one of -> ROUMEN,PORT_VELOA,ELDERINE,URUGA,ALBERSTOL_RUINS;
+world: (String)
+World of location
+x: (double)
+x of location
+y: (double)
+y of location
+z: (double)
+z of location
+yaw: (double)
+yaw of location
+pitch: (double)
+pitch of location
+name: (String)
 reqLevel: (Integer)
 amount: (Integer)
 ```
