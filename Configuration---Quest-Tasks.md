@@ -8,7 +8,7 @@ Rest of the attributes you need to add here is depends on the taskType. So here 
 ### TaskCollect
 ```yml
 keyOfMobsItemDropsFrom: (String List)
-Key of the mobs that will drop quest items
+MythicMob key of the mobs that will drop quest items.
 chance: (Double)
 Chance to drop on mob death
 itemDrop: (Item Reference)
@@ -19,7 +19,7 @@ Amount of items needed to finish this task
 ### TaskDealDamage
 ```yml
 mobKey: (String)
-Unlike TaskCollect there is only one mob.
+Unlike TaskCollect there is only one MythicMob.
 damageNeeded: (Integer)
 Amount of damage to deal to complete this task
 ```
@@ -33,7 +33,7 @@ Amount of ingredient needed to finish this task
 ### TaskGift
 ```yml
 mobKey: (String)
-Mob to give items to
+MythicMob to give items to
 item: (ItemReference Section)
 Guide on ItemReference Section => https://github.com/Lix3nn53/GuardiansOfAdelia/wiki/Configuration---Item-Reference
 amountNeeded: (Integer)
@@ -47,7 +47,7 @@ ID of NPC to left click, stored in the citizens config.
 ### TaskKill
 ```yml
 mobKey: (String)
-Unlike TaskCollect there is only one mob.
+Unlike TaskCollect there is only one MythicMob.
 amountNeeded: (Integer)
 Amount of kills to finish this task
 ```
